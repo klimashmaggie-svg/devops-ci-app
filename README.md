@@ -7,3 +7,6 @@ CI: Pylint → pytest → Docker build → smoke-test → GHCR. Push в `main` �
 - Health endpoint — `/health`.
 - Образ — `ghcr.io/klimashmaggie-svg/devops-ci-app`.
 - Workflow — `.github/workflows/ci.yml`.
+
+Git-теги `v*` публикуются под соответствующим Docker-тегом без префикса `v`.
+Параметры для развёртывания описаны в [инструкции](docs/server-setup.md).
