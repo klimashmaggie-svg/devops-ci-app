@@ -57,9 +57,9 @@ jobs:
   image:
     needs: test
     runs-on: ubuntu-latest
-    # Первый запуск воспроизводит отказ записи в GHCR.
     permissions:
       contents: read
+      packages: write
     steps:
       - name: Checkout
         uses: actions/checkout@v7
